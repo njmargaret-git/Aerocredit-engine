@@ -1,0 +1,11 @@
+{
+  "packageList": [
+    "streamlit",
+    "pandas",
+    "numpy",
+    "duckdb",
+    "statsmodels",
+    "scikit-learn"
+  ],
+  "resourcePath": "c:\\Users\\User\\OneDrive\\Desktop\\agritech model"
+}
